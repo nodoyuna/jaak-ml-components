@@ -1,0 +1,18 @@
+# Global owners for the entire repository
+* @jaak-ai/ml-engineers
+
+# Preprocessor components
+/preprocessors/image/ @jaak-ai/vision-team
+/preprocessors/video/ @jaak-ai/vision-team
+
+# Evaluator components
+/evaluators/classification/ @jaak-ai/ml-engineers
+/evaluators/detection/ @jaak-ai/vision-team
+
+# Serving components
+/serving/rest/ @jaak-ai/backend-team
+/serving/grpc/ @jaak-ai/backend-team
+
+# Utility components
+/utils/data_validation/ @jaak-ai/data-team
+/utils/model_optimization/ @jaak-ai/mlops-team
